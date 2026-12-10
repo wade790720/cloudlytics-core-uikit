@@ -53,7 +53,7 @@ const Pagination = ({ activePage = 1, maxButtons = 5, ...props }: PaginationProp
   const range = getRange({ activePage, pages: props.pages, maxButtons })
   const goto = (page: number) => {
     if (page === activePage) return
-    props.onSelect && props.onSelect(page)
+    props.onSelect?.(page)
   }
   const handleSelectLimit = (e: React.MouseEvent, { eventKey }: DropdownSelectEventProps) => {
     if (eventKey && props.onLimitChange) {

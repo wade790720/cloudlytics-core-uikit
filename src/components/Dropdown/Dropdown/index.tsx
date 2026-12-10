@@ -82,7 +82,7 @@ const Dropdown = forwardRef<DropdownActions, DropdownProps>(function Dropdown(
   ) => {
     if (!eventKey) return
     setEventKay(eventKey)
-    props.onSelect && props.onSelect(e, { eventKey })
+    props.onSelect?.(e, { eventKey })
     popupRef.current?.close()
   }
 

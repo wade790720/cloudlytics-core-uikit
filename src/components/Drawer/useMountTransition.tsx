@@ -12,7 +12,7 @@ const useMountTransition = (isMounted: boolean, unmountDelay = 0) => {
       timeoutId = setTimeout(() => setIsTransitioning(false), unmountDelay)
     }
     return () => {
-      timeoutId && clearTimeout(timeoutId)
+      if (timeoutId) clearTimeout(timeoutId)
     }
   }, [unmountDelay, isMounted, isTransitioning])
 

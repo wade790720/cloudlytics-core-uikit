@@ -64,27 +64,26 @@ const Select = ({ isMulti = false, ...props }: FormControlProps & SelectProps) =
       const newSelected = selected.concat(option)
       setSelected([...selected, option])
 
-      props.onChange && props.onChange(e, { selected: option.eventKey, selectedList: newSelected })
+      props.onChange?.(e, { selected: option.eventKey, selectedList: newSelected })
     } else {
       setSelected([option])
-      props.onChange && props.onChange(e, { selected: option.eventKey, selectedList: [option] })
+      props.onChange?.(e, { selected: option.eventKey, selectedList: [option] })
     }
     popupRef.current?.close()
   }
 
   const handleClear = (e: React.MouseEvent<Element, MouseEvent>) => {
     setSelected([])
-    props.onChange && props.onChange(e, { selected: null, selectedList: [] })
+    props.onChange?.(e, { selected: null, selectedList: [] })
   }
 
   const handleRemoveItem = (e: React.MouseEvent<Element, MouseEvent>, item: SelectOptionType) => {
     const newSelected = selected.filter(option => option.eventKey !== item.eventKey)
     setSelected(newSelected)
-    props.onChange &&
-      props.onChange(e, {
-        selected: null,
-        selectedList: newSelected,
-      })
+    props.onChange?.(e, {
+      selected: null,
+      selectedList: newSelected,
+    })
   }
 
   return (

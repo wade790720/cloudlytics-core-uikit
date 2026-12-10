@@ -43,15 +43,15 @@ const Drawer = ({
   const bodyEl = bodyRef.current
 
   useEffect(() => {
-    bodyEl && bodyEl.appendChild(portalRootRef.current)
+    bodyEl?.appendChild(portalRootRef.current)
   }, [])
 
   useEffect(() => {
     const updatePageScroll = () => {
       if (open) {
-        bodyEl && (bodyEl.style.overflow = "hidden")
+        if (bodyEl) bodyEl.style.overflow = "hidden"
       } else {
-        bodyEl && (bodyEl.style.overflow = "unset")
+        if (bodyEl) bodyEl.style.overflow = "unset"
       }
     }
     updatePageScroll()

@@ -42,13 +42,13 @@ const PaginationTable = ({
 
   const handleSelect = (page: number) => {
     setPage(page)
-    onSelectPage && onSelectPage(page, limit)
+    onSelectPage?.(page, limit)
   }
 
   const handleChangeLength = (dataKey: number) => {
     setPage(1)
     setLimit(dataKey)
-    onSelectPage && onSelectPage(1, dataKey)
+    onSelectPage?.(1, dataKey)
   }
 
   const visualData = data.filter((_, i) => {

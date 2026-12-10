@@ -30,7 +30,7 @@ const ButtonGroup = (props: ButtonGroupProps) => {
     if (!eventKey) return
 
     setEventKay(eventKey)
-    props.onSelect && props.onSelect(e, { eventKey })
+    props.onSelect?.(e, { eventKey })
   }
 
   return (

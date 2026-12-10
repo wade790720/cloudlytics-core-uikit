@@ -76,20 +76,18 @@ const RangePicker = React.forwardRef(function RangePicker(
         from: startDate,
         to: endDate,
       })
-      range.from !== null && setStartDate(range.from)
-      range.to !== null && setEndDate(range.to)
+      if (range.from !== null) setStartDate(range.from)
+      if (range.to !== null) setEndDate(range.to)
       if (!range.from && !range.to) {
-        props.onChange &&
-          props.onChange({
-            startDate: startDate || null,
-            endDate: null,
-          })
+        props.onChange?.({
+          startDate: startDate || null,
+          endDate: null,
+        })
       } else {
-        props.onChange &&
-          props.onChange({
-            startDate: range.from || null,
-            endDate: range.to || null,
-          })
+        props.onChange?.({
+          startDate: range.from || null,
+          endDate: range.to || null,
+        })
       }
     },
     onMonthChange: date => {

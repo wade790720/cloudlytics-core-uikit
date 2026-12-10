@@ -63,7 +63,7 @@ const FormInput = React.forwardRef(function FormInput(
         onChange={e => {
           if (e.target.value.trim() === "") setEntered(false)
           else setEntered(true)
-          props.onChange && props.onChange(e)
+          props.onChange?.(e)
         }}
       />
     </div>

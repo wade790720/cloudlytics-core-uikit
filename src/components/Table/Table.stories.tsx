@@ -240,7 +240,7 @@ type TableCellWithUserProps = Omit<TableCellProps, "rowData" | "dataKey"> & {
 }
 const ActionCell = ({ rowData, dataKey, ...props }: TableCellWithUserProps) => {
   function handleAction() {
-    rowData && alert(`id:${rowData[dataKey]}`)
+    if (rowData) alert(`id:${rowData[dataKey]}`)
   }
   return (
     <Cell {...props} className="link-group">

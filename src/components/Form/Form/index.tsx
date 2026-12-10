@@ -17,7 +17,7 @@ const Form = ({ layout, labelWidth, ...props }: FormProps) => {
 
   const submit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
-    props.onSubmit && props.onSubmit(e)
+    props.onSubmit?.(e)
   }
 
   return (

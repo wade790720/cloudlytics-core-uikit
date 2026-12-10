@@ -36,13 +36,13 @@ export type ModalFooterProps = {
 
 const ModalFooter = (props: ModalFooterProps) => {
   const handleConfirm = () => {
-    props.onConfirm && props.onConfirm()
-    props.onClose && props.onClose()
+    props.onConfirm?.()
+    props.onClose?.()
   }
 
   const handleCancel = () => {
-    props.onCancel && props.onCancel()
-    props.onClose && props.onClose()
+    props.onCancel?.()
+    props.onClose?.()
   }
 
   return (

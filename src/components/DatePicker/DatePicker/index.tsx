@@ -58,7 +58,7 @@ const DatePicker = ({ dateFormat = "YYYY-MM-DD", inputProps, ...props }: DatePic
     onDayClick: (date: Date, { disabled }) => {
       if (disabled) return
       setDate(date)
-      props?.onChange && props.onChange(date)
+      props?.onChange?.(date)
     },
   }
   if (props?.maxDate) {
@@ -74,7 +74,7 @@ const DatePicker = ({ dateFormat = "YYYY-MM-DD", inputProps, ...props }: DatePic
   }
 
   useEffect(() => {
-    props.date && setDate(props.date)
+    if (props.date) setDate(props.date)
   }, [props.date])
 
   return (

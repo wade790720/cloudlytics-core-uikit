@@ -64,7 +64,7 @@ const InlineEdit = (props: InlineEditProps) => {
   const prevEditing = usePrevious(props.editing)
   useLayoutEffect(() => {
     if (prevEditing !== props.editing && props.editing) {
-      editViewRef.current && (editViewRef.current.value = props.defaultValue || "")
+      if (editViewRef.current) editViewRef.current.value = props.defaultValue || ""
     }
   }, [props.editing, props.defaultValue])
 

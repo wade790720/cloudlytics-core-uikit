@@ -37,7 +37,7 @@ const Tabs = ({ ...props }: TabsProps): JSX.Element => {
   ) => {
     if (!eventKey) return
     setActiveKey(eventKey)
-    props.onSelect && props.onSelect(e, { eventKey })
+    props.onSelect?.(e, { eventKey })
   }
 
   const hasChild = useMemo(() => {

@@ -3,7 +3,7 @@ import cx from "classnames"
 import styled from "./Button.module.scss"
 import { WithComponent, EventKey } from "types/common"
 
-const VARIANT = {
+export const VARIANT = {
   PRIMARY: "primary",
   SECONDARY: "secondary",
   IMPORTANT: "important",
@@ -14,7 +14,7 @@ export type ButtonProps = {
   /**
    * Specify the type of the
    */
-  variant?: typeof VARIANT[keyof typeof VARIANT]
+  variant?: (typeof VARIANT)[keyof typeof VARIANT]
   /**
    * The size is full of the button.
    */
@@ -59,7 +59,7 @@ export const Button = ({
       )}
       style={props.style}
       onClick={e => {
-        onClick && onClick(e, { eventKey: eventKey })
+        onClick?.(e, { eventKey: eventKey })
       }}
       {...props}>
       {children}

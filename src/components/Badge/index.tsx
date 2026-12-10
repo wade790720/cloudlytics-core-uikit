@@ -2,7 +2,7 @@ import cx from "classnames"
 import styled from "./Badge.module.scss"
 import { WithComponent } from "types/common"
 
-const VARIANT = {
+export const VARIANT = {
   PRIMARY: "primary",
   SECONDARY: "secondary",
   IMPORTANT: "important",
@@ -12,7 +12,7 @@ export type BadgeProps = {
   /**
    * Specify the type of the
    */
-  variant?: typeof VARIANT[keyof typeof VARIANT]
+  variant?: (typeof VARIANT)[keyof typeof VARIANT]
   /**
    * Specify if the is circle
    */

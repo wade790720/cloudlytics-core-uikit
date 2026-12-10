@@ -22,7 +22,7 @@ export function open(Modal: React.FC<ModalProps>, config: ModalProps) {
     const bind = (fn?: () => void) =>
       fn
         ? () => {
-            typeof fn === "function" && fn()
+            if (typeof fn === "function") fn()
             close()
           }
         : close
@@ -36,6 +36,7 @@ export function open(Modal: React.FC<ModalProps>, config: ModalProps) {
   }
 
   function render(config: ModalProps) {
+    // eslint-disable-next-line react/no-deprecated -- peer range is React >=16.9, where createRoot does not exist
     ReactDOM.render(<Modal {...bindClose(config)} />, modalDiv)
   }
 

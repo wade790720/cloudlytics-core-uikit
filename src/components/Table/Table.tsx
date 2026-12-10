@@ -1,5 +1,3 @@
-import React from "react"
-
 import { Table as RsuiteTable, TableProps as RsuiteTableProps } from "rsuite-table"
 
 // C:\Users\User\Documents\core-uikit\node_modules\rsuite-table\es\less
