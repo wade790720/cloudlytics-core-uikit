@@ -4,7 +4,7 @@
 [![Storybook](https://img.shields.io/badge/storybook-online-FF4785?logo=storybook&logoColor=white)](https://wade790720.github.io/cloudlytics-core-uikit/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](#license)
 
-Cloudlytics 雲策數據跨產品共用的 React/TypeScript 元件庫，每個元件的文件與互動範例都在[線上 Storybook](https://wade790720.github.io/cloudlytics-core-uikit/)。
+Cloudlytics 雲策數據跨產品共用的 React / TypeScript 元件庫，每個元件的文件與互動範例都在[線上 Storybook](https://wade790720.github.io/cloudlytics-core-uikit/)。
 
 ## 目錄
 
@@ -45,7 +45,7 @@ yarn install --ignore-engines
 Storybook 6 使用 webpack 的 md4 雜湊，在 Node 17 以上要先開啟舊版 OpenSSL：
 
 ```sh
-# macOS／Linux
+# macOS / Linux
 export NODE_OPTIONS=--openssl-legacy-provider
 # Windows PowerShell
 $env:NODE_OPTIONS = "--openssl-legacy-provider"
