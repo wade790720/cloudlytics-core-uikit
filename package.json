@@ -13,8 +13,8 @@
     "build"
   ],
   "scripts": {
-    "start": "start-storybook -p 6006 -s public",
-    "build": "build-storybook -s public -o storybook-static",
+    "start": "start-storybook -p 6006",
+    "build": "build-storybook -o storybook-static",
     "build:library": "rollup -c",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
