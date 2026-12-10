@@ -4,7 +4,7 @@
 [![Storybook](https://img.shields.io/badge/storybook-online-FF4785?logo=storybook&logoColor=white)](https://wade790720.github.io/cloudlytics-core-uikit/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](#license)
 
-Cloudlytics 雲策數據跨產品共用的 React／TypeScript 元件庫，每個元件的文件與互動範例都在[線上 Storybook](https://wade790720.github.io/cloudlytics-core-uikit/)。
+Cloudlytics 雲策數據跨產品共用的 React/TypeScript 元件庫，每個元件的文件與互動範例都在[線上 Storybook](https://wade790720.github.io/cloudlytics-core-uikit/)。
 
 ## 目錄
 
@@ -17,7 +17,8 @@ Cloudlytics 雲策數據跨產品共用的 React／TypeScript 元件庫，每個
 
 ## Background
 
-Cloudlytics 有 CDP（用戶畫像）、RTI（即時數據）、BI 三條產品線，如果各自開發表單、日期區間、資料表格這類相同的元件，樣式與行為就會不一致。這個元件庫集中維護這些共用元件，用 Storybook 當設計與工程共用的文件，再用 Rollup 打包成 npm 套件，讓各產品線安裝同一份元件。
+Cloudlytics 有 CDP（用戶畫像）、RTI（即時數據）、BI 三條產品線，如果各自開發表單、日期區間、資料表格這類相同的元件，樣式與行為就會不一致。
+這個元件庫主要任務集中維護這些共用元件，用 Storybook 當設計與工程共用的 SPEC，再用 Rollup 打包成 npm 套件，讓各個產品線都能安裝同一份元件。
 
 ## Install
 
